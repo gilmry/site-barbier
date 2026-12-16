@@ -1,18 +1,25 @@
+# Gel du 2026-12-16 (lettre de mission Dependabot) : aucune PR de version.
+# Reprise : remettre les limites d'avant (voir l'historique git) au dégel du projet.
 # Montées de version automatiques (plan de vulnérabilités §7, CyFun ID.RA-08.2 E).
 version: 2
 updates:
   - package-ecosystem: composer
+    open-pull-requests-limit: 0
     directory: /
     schedule: { interval: weekly }
   - package-ecosystem: npm
+    open-pull-requests-limit: 0
     directory: /frontend
     schedule: { interval: weekly }
   - package-ecosystem: npm
+    open-pull-requests-limit: 0
     directory: /harness/browser
     schedule: { interval: weekly }
   - package-ecosystem: github-actions
+    open-pull-requests-limit: 0
     directory: /
     schedule: { interval: weekly }
   - package-ecosystem: docker
+    open-pull-requests-limit: 0
     directory: /docker
     schedule: { interval: weekly }
